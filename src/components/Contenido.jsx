@@ -28,7 +28,7 @@ export default function Contenido() {
                 <h2 className="text-2xl font-bold md:text-3xl">Instálalo en tres pasos</h2>
                 <div className="mt-10 grid grid-cols-1 items-center gap-8 lg:grid-cols-2">
                     <p className="max-w-prose text-lg text-muted dark:text-muted-dark">
-                    Funciona en Linux, macOS y Windows con Docker 24 o superior. Instálalo, comprueba la versión y abre el panel.
+                    Funciona en Linux, macOS y Windows. Instálalo, comprueba la versión y abre el panel.
                     </p>
                     <pre className="overflow-x-auto rounded-lg border border-line bg-terminal p-4 text-xs leading-loose text-slate-200 md:text-sm dark:border-line-dark">
                     <span className="block text-slate-400"># instalar</span>
