@@ -5,9 +5,6 @@ export default function Hero() {
         <section id="inicio" className="scroll-mt-16">
         <div className="mx-auto grid max-w-6xl grid-cols-1 items-center gap-10 px-4 py-16 md:px-6 md:py-24 lg:grid-cols-2">
             <div>
-                <p className="mb-4 inline-block rounded-full border border-accent px-3 py-1 font-display text-sm text-accent dark:border-accent-dark dark:text-accent-dark">
-                    versión 1.0.0
-                </p>
                 <h1 className="font-display text-3xl leading-tight font-bold tracking-tight text-ink dark:text-ink-dark md:text-4xl lg:text-5xl">
                     Tus contenedores, a un comando de distancia
                 </h1>
