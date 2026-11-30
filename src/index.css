@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+@theme {
+  /* 1. Tokens de color */
+  --color-surface: #0f172a; /* Fondo oscuro terminal */
+  --color-surface-light: #f8fafc; /* Fondo claro documentación */
+  --color-border: #334155;
+  --color-accent: #10b981; /* Verde terminal resaltar */
+  
+  /* 2. Tipografía para código */
+  --font-mono: "JetBrains Mono", ui-monospace;
+
+  /* 3. BONUS: Animación de entrada registrada como utilidad */
+  --animate-slide-in: slide-in 0.5s ease-out forwards;
+  
+  @keyframes slide-in {
+    from {
+      opacity: 0;
+      transform: translateY(10px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+}
+
+/* Configuración base para modo oscuro y claro */
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-surface-light text-slate-800 dark:bg-surface dark:text-slate-200 transition-colors duration-300;
+  }
+}
